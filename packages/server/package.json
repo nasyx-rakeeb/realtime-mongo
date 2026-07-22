@@ -49,8 +49,8 @@
   },
   "dependencies": {
     "@realtimemongo/shared": "workspace:*",
-    "mongodb": "^7.3.0",
-    "ws": "^8.21.0"
+    "mongodb": "^7.5.0",
+    "ws": "^8.21.1"
   },
   "devDependencies": {
     "@types/ws": "^8.18.1",
