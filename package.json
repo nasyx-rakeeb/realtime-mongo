@@ -16,17 +16,17 @@
     "@changesets/cli": "^2.27.0",
     "@types/node": "^25.9.3",
     "@types/ws": "^8.18.1",
-    "@typescript-eslint/eslint-plugin": "^8.61.1",
-    "@typescript-eslint/parser": "^8.61.1",
+    "@typescript-eslint/eslint-plugin": "^8.68.0",
+    "@typescript-eslint/parser": "^8.68.0",
     "eslint": "^8.0.0",
-    "mongodb": "^7.3.0",
+    "mongodb": "^7.6.0",
     "mongodb-memory-server": "^11.2.0",
-    "prettier": "^3.0.0",
+    "prettier": "^3.9.6",
     "tsup": "^8.0.0",
-    "turbo": "^2.0.0",
+    "turbo": "^2.10.12",
     "typescript": "^5.4.0",
     "vitest": "^1.4.0",
-    "ws": "^8.21.0"
+    "ws": "^8.21.3"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
